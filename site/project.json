@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/quiz-app",
+  "branch": "main",
+  "title": "Quiz App",
+  "description": "Multiple-choice quiz in the browser: answer each question, see right and wrong instantly, and get your score at the end.",
+  "accent": "#c2255c",
+  "app": "https://sairohitp.github.io/quiz-app/"
+}
