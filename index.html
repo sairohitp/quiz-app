@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ten-question multiple-choice quiz on web development basics.">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <main class="app">
+    <header class="bar">
+      <h1>Web Basics Quiz</h1>
+      <span id="progress" class="progress"></span>
+    </header>
+    <section class="quiz" aria-live="polite">
+      <h2 id="question" class="question">Loading question</h2>
+      <div id="answers" class="answers"></div>
+      <p id="result" class="result" hidden></p>
+      <button id="next" type="button" class="next" hidden>Next question</button>
+    </section>
+  </main>
+  <script src="index.js"></script>
+</body>
+</html>
